@@ -1,0 +1,44 @@
+.login {
+  padding: 1.5rem 1rem;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: #f9fafa;
+}
+
+.login-hero {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.login-title {
+  margin: 0 0 0.4rem 0;
+  font-size: 1.3rem;
+  color: #1f2937;
+  font-weight: 600;
+}
+
+.login-subtitle {
+  margin: 0;
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.login-input {
+  padding: 0.9rem 1rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  font-size: 0.95rem;
+  outline: none;
+}
+
+.login-input:focus {
+  border-color: #2f3b52;
+  box-shadow: 0 0 0 3px rgba(47, 59, 82, 0.1);
+}

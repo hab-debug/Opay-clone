@@ -1,0 +1,114 @@
+.history-page {
+  padding: 1.2rem 1rem;
+  background: #acc5c5;
+  min-height: 100vh;
+}
+
+.page-header {
+  margin-bottom: 1.2rem;
+}
+
+.page-header h2 {
+  margin: 0 0 0.4rem 0;
+  font-size: 1.2rem;
+  color: #1f2937;
+  font-weight: 600;
+}
+
+.page-header p {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #6b7280;
+}
+
+/* Filters (tabs) */
+.history-filters {
+  display: flex;
+  gap: 0.6rem;
+  margin-bottom: 1.2rem;
+  overflow-x: auto;
+  padding-bottom: 0.4rem;
+}
+
+.filter-btn {
+  background: #f3f4f6;
+  border: none;
+  color: #4b5563;
+  padding: 0.6rem 0.9rem;
+  border-radius: 16px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.filter-btn.active {
+  background: #2f3b52;
+  color: #fff;
+}
+
+/* List */
+.transaction-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+/* Re‑use transaction item style if you used it in Dashboard */
+.transaction-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.transaction-left {
+  flex: 1;
+}
+
+.transaction-desc {
+  font-size: 0.85rem;
+  color: #374151;
+  margin: 0 0 0.15rem 0;
+}
+
+.transaction-time {
+  font-size: 0.75rem;
+  color: #9ca3af;
+}
+
+.transaction-amount {
+  font-size: 0.85rem;
+  font-weight: 600;
+  white-space: nowrap;
+  margin-left: 0.5rem;
+}
+
+.transaction-amount.credit {
+  color: #10b981;
+}
+
+.transaction-amount.debit {
+  color: #ef4444;
+}
+
+.transaction-amount.bill-tag {
+  font-size: 0.75rem;
+  padding: 0.15rem 0.4rem;
+  border-radius: 6px;
+  background: #fef3c7;
+  color: #d97706;
+}
+
+/* Mobile tweaks */
+.history-filters {
+  margin-bottom: 1.2rem;
+}
+
+.no-transactions {
+  text-align: center;
+  font-size: 0.85rem;
+  color: #6b7280;
+  margin: 1rem 0;
+}

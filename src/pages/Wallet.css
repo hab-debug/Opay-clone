@@ -1,0 +1,142 @@
+.wallet-page {
+  padding: 1.2rem 1rem;
+  background: #bedbdb;
+  min-height: 100vh;
+}
+
+/* Main wallet card */
+.wallet-card {
+  background: linear-gradient(135deg, #1f2937, #2f456a);
+  color: #f9fafa;
+  border-radius: 16px;
+  padding: 1.5rem 1.2rem;
+  margin-bottom: 1.4rem;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.18);
+}
+
+.wallet-title {
+  margin: 0 0 0.25rem 0;
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+.wallet-balance {
+  margin: 0 0 0.1rem 0;
+  font-size: 1.35rem;
+  font-weight: 600;
+}
+
+.wallet-caption {
+  margin: 0 0 0.8rem 0;
+  font-size: 0.8rem;
+  opacity: 0.85;
+}
+
+.wallet-actions {
+  display: flex;
+  gap: 0.8rem;
+}
+
+.wallet-btn {
+  flex: 1;
+  background: rgba(255,255,255,0.12);
+  border: 1px solid rgba(255,255,255,0.3);
+  color: #fff;
+  padding: 0.65rem 1rem;
+  border-radius: 10px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.wallet-btn:hover {
+  background: rgba(255,255,255,0.18);
+}
+
+/* Savings section */
+.wallet-section {
+  margin-bottom: 1.6rem;
+}
+
+.section-title {
+  margin: 0 0 0.5rem 0;
+  font-size: 0.95rem;
+  color: #1f2937;
+  font-weight: 600;
+}
+
+/* Savings list */
+.savings-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.savings-item {
+  background: #fff;
+  border-radius: 12px;
+  padding: 0.9rem 1rem;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+}
+
+.savings-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 0.4rem;
+}
+
+.savings-name {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #1f2937;
+  font-weight: 500;
+}
+
+.savings-amount {
+  font-size: 0.8rem;
+  color: #6b7280;
+}
+
+/* Progress bar */
+.savings-progress-wrapper {
+  height: 6px;
+  background: #f3f4f6;
+  border-radius: 3px;
+  overflow: hidden;
+  margin-bottom: 0.5rem;
+}
+
+.savings-progress-bar {
+  height: 100%;
+  background: #10b981;
+  border-radius: 3px;
+  transition: width 0.3s ease;
+}
+
+/* Footer */
+.savings-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.savings-rate {
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+.view-btn {
+  background: transparent;
+  border: 1px solid #e0e0e0;
+  color: #374151;
+  padding: 0.4rem 0.7rem;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.view-btn:hover {
+  background: #f3f4f6;
+}

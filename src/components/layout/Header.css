@@ -1,0 +1,47 @@
+/* You can add this to BankLayout.css or split into Header.css later */
+.header-left, .header-right {
+  display: flex;
+  align-items: center;
+}
+.app-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0;
+}
+.icon-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #fff;
+  padding: 0.25rem;
+}
+.icon-btn svg {
+  vertical-align: middle;
+}
+.ml-2 {
+  margin-left: 0.5rem;
+}
+/* Header icons */
+.header-icon {
+  width: 22px;
+  height: 22px;
+  color: rgba(255, 255, 255, 0.85);
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: 50%;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header-icon:hover {
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  transform: scale(1.1);
+}
+
+.header-icon.active {
+  background: rgba(16, 185, 129, 0.2);
+  color: #10b981;
+}

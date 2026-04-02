@@ -1,0 +1,244 @@
+/* Dashboard container */
+.dashboard {
+  padding: 1.2rem 1rem;
+}
+
+/* Balance card */
+.balance-card {
+  background: linear-gradient(135deg, #263244, #b8c6df);
+  color: #f9fafa;
+  border-radius: 16px;
+  padding: 1rem;
+  margin-bottom: 1.4rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.balance-top {
+  margin-bottom: 0.8rem;
+}
+
+.balance-label {
+  font-size: 0.85rem;
+  opacity: 0.9;
+  margin: 0 0 0.25rem 0;
+}
+
+.balance-amount {
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.balance-bottom {
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* Button */
+.btn-primary {
+  background: #10b981;
+  border: none;
+  color: #fff;
+  padding: 0.5rem 0.9rem;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-primary:hover {
+  background: #0da671;
+}
+
+/* Quick actions grid */
+.quick-actions-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-bottom: 1.6rem;
+}
+
+/* Each action card */
+.action-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 0.85rem 0.4rem;
+  text-align: center;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: all 0.25s ease;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.action-card:hover {
+  background: #f7f9fc;
+  border-color: rgba(47, 59, 82, 0.12);
+  transform: translateY(-1px);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.14);
+}
+
+.action-card:active {
+  transform: translateY(0);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+}
+
+/* Icon */
+.action-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 1.15rem;
+  background: #1f3a5f;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.16);
+}
+
+/* Label */
+.action-label {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #374151;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+/* Recent Transactions */
+.recent-transactions {
+  margin-bottom: 2rem;
+}
+
+.section-heading {
+  font-size: 0.95rem;
+  color: #374151;
+  margin: 0 0 0.8rem 0;
+  font-weight: 600;
+}
+
+/* Each transaction */
+.transaction-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.6rem 0;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.transaction-left {
+  flex: 1;
+}
+
+.transaction-desc {
+  font-size: 0.85rem;
+  color: #d8dde6;
+  margin: 0 0 0.15rem 0;
+}
+
+.transaction-time {
+  font-size: 0.75rem;
+  color: #edf0f7;
+}
+
+.transaction-amount {
+  font-size: 0.85rem;
+  font-weight: 600;
+  white-space: nowrap;
+  margin-left: 0.5rem;
+}
+
+.transaction-amount.debit {
+  color: #ef4444;
+}
+
+.transaction-amount.credit {
+  color: #10b981;
+}
+
+/* --- RESPONSIVE / MOBILE OPTIMIZATION --- */
+
+/* Small mobile screens */
+@media (max-width: 540px) {
+  .dashboard {
+    padding: 1rem 0.8rem;
+  }
+
+  .balance-card {
+    padding: 0.9rem 0.9rem;
+  }
+
+  .balance-label {
+    font-size: 0.8rem;
+  }
+
+  .balance-amount {
+    font-size: 1.3rem;
+  }
+
+  .btn-primary {
+    padding: 0.5rem 0.85rem;
+    font-size: 0.8rem;
+  }
+
+  /* Mobile: 2-column grid for actions */
+  .quick-actions-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.8rem;
+    margin-bottom: 1.3rem;
+  }
+
+  .action-card {
+    padding: 0.8rem 0.4rem;
+  }
+
+  .action-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 1.05rem;
+  }
+
+  .action-label {
+    font-size: 0.7rem;
+  }
+
+  /* Transactions */
+  .transaction-desc {
+    font-size: 0.8rem;
+    margin-bottom: 0.1rem;
+  }
+
+  .transaction-time {
+    font-size: 0.7rem;
+  }
+
+  .transaction-amount {
+    font-size: 0.8rem;
+    margin-left: 0.4rem;
+  }
+}
+
+/* Tablet / mid‑screen */
+@media (min-width: 541px) and (max-width: 768px) {
+  .dashboard {
+    padding: 1rem;
+  }
+
+  .quick-actions-grid {
+    gap: 0.9rem;
+  }
+
+  .transaction-desc {
+    font-size: 0.82rem;
+  }
+
+  .transaction-time {
+    font-size: 0.72rem;
+  }
+}
