@@ -1,4 +1,4 @@
-//* Full screen coverage - no scrollbars */
+/* Full screen coverage - no scrollbars */
 * {
   margin: 0;
   padding: 0;
@@ -7,8 +7,8 @@
 
 html, body {
   width: 100%;
-  height: 100vh;     /* Full viewport height */
-  overflow: hidden;  /* No scrollbars */
+  height: 100vh;     
+  overflow: hidden;  
   background: #0d1117;
 }
 
@@ -28,7 +28,7 @@ html, body {
 }
 
 /* Header */
-/* Header - matches your screenshot */
+
 .header {
   flex-shrink: 0;
   background: linear-gradient(180deg, #1f2937 0%, #2f3b52 100%);
@@ -58,7 +58,7 @@ html, body {
 .header-title {
   font-size: 1.1rem;
   font-weight: 700;
-  color: #fff
+  color: #fff;
   margin: 0;
   line-height: 1.3;
 }
